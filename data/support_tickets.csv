@@ -1,0 +1,97 @@
+ticket_id,message,category
+T0005,"Hello, Please explain the unexpected invoice amount.",Billing
+T0016,The subscription fee seems incorrect.,Billing
+T0065,"Hello, The parcel is damaged on arrival.",Delivery
+T0020,"Hello, Why is there an extra tax charge.",Billing
+T0034,The website is very slow today.,Technical
+T0078,"Hi support, Please close my account permanently.",Account
+T0093,"Hi support, I cannot find my account settings.",Account
+T0051,"Hi support, My package has not arrived yet.",Delivery
+T0024,"Hi support, Please cancel and refund the duplicate payment.",Billing
+T0017,"Hello, The subscription fee seems incorrect.",Billing
+T0050,"Hello, My package has not arrived yet.",Delivery
+T0092,"Hello, I cannot find my account settings.",Account
+T0014,"Hello, I need a copy of my payment receipt.",Billing
+T0007,My refund has not arrived.,Billing
+T0079,How can I change my profile name.,Account
+T0042,"Hi support, The application freezes when I upload a file.",Technical
+T0018,"Hi support, The subscription fee seems incorrect.",Billing
+T0038,"Hello, The verification code is not arriving.",Technical
+T0054,"Hi support, The tracking link shows no movement.",Delivery
+T0055,The courier delivered to the wrong address.,Delivery
+T0056,"Hello, The courier delivered to the wrong address.",Delivery
+T0046,My data export fails with an error.,Technical
+T0070,Can you share the shipment tracking number.,Delivery
+T0081,"Hi support, How can I change my profile name.",Account
+T0032,"Hello, The dashboard shows an error message.",Technical
+T0023,"Hello, Please cancel and refund the duplicate payment.",Billing
+T0063,"Hi support, My order arrived with a missing item.",Delivery
+T0069,"Hi support, The delivery status says completed but nothing came.",Delivery
+T0067,The delivery status says completed but nothing came.,Delivery
+T0022,Please cancel and refund the duplicate payment.,Billing
+T0089,"Hello, Please change my communication preferences.",Account
+T0013,I need a copy of my payment receipt.,Billing
+T0041,"Hello, The application freezes when I upload a file.",Technical
+T0088,Please change my communication preferences.,Account
+T0025,The mobile app crashes after login.,Technical
+T0037,The verification code is not arriving.,Technical
+T0031,The dashboard shows an error message.,Technical
+T0073,I need to update my email address.,Account
+T0039,"Hi support, The verification code is not arriving.",Technical
+T0071,"Hello, Can you share the shipment tracking number.",Delivery
+T0058,I want to change my delivery date.,Delivery
+T0060,"Hi support, I want to change my delivery date.",Delivery
+T0047,"Hello, My data export fails with an error.",Technical
+T0076,Please close my account permanently.,Account
+T0004,Please explain the unexpected invoice amount.,Billing
+T0091,I cannot find my account settings.,Account
+T0011,"Hello, The coupon was not applied at checkout.",Billing
+T0094,I want to remove an old saved address.,Account
+T0040,The application freezes when I upload a file.,Technical
+T0075,"Hi support, I need to update my email address.",Account
+T0095,"Hello, I want to remove an old saved address.",Account
+T0009,"Hi support, My refund has not arrived.",Billing
+T0082,My account was locked unexpectedly.,Account
+T0096,"Hi support, I want to remove an old saved address.",Account
+T0064,The parcel is damaged on arrival.,Delivery
+T0029,"Hello, I cannot reset my password.",Technical
+T0028,I cannot reset my password.,Technical
+T0006,"Hi support, Please explain the unexpected invoice amount.",Billing
+T0015,"Hi support, I need a copy of my payment receipt.",Billing
+T0033,"Hi support, The dashboard shows an error message.",Technical
+T0043,The account login page keeps refreshing.,Technical
+T0084,"Hi support, My account was locked unexpectedly.",Account
+T0053,"Hello, The tracking link shows no movement.",Delivery
+T0080,"Hello, How can I change my profile name.",Account
+T0003,"Hi support, I was charged twice for my monthly plan.",Billing
+T0012,"Hi support, The coupon was not applied at checkout.",Billing
+T0052,The tracking link shows no movement.,Delivery
+T0074,"Hello, I need to update my email address.",Account
+T0066,"Hi support, The parcel is damaged on arrival.",Delivery
+T0010,The coupon was not applied at checkout.,Billing
+T0026,"Hello, The mobile app crashes after login.",Technical
+T0008,"Hello, My refund has not arrived.",Billing
+T0027,"Hi support, The mobile app crashes after login.",Technical
+T0044,"Hello, The account login page keeps refreshing.",Technical
+T0021,"Hi support, Why is there an extra tax charge.",Billing
+T0087,"Hi support, I want to update my phone number.",Account
+T0057,"Hi support, The courier delivered to the wrong address.",Delivery
+T0090,"Hi support, Please change my communication preferences.",Account
+T0001,I was charged twice for my monthly plan.,Billing
+T0072,"Hi support, Can you share the shipment tracking number.",Delivery
+T0030,"Hi support, I cannot reset my password.",Technical
+T0077,"Hello, Please close my account permanently.",Account
+T0059,"Hello, I want to change my delivery date.",Delivery
+T0083,"Hello, My account was locked unexpectedly.",Account
+T0036,"Hi support, The website is very slow today.",Technical
+T0062,"Hello, My order arrived with a missing item.",Delivery
+T0048,"Hi support, My data export fails with an error.",Technical
+T0002,"Hello, I was charged twice for my monthly plan.",Billing
+T0049,My package has not arrived yet.,Delivery
+T0019,Why is there an extra tax charge.,Billing
+T0045,"Hi support, The account login page keeps refreshing.",Technical
+T0086,"Hello, I want to update my phone number.",Account
+T0068,"Hello, The delivery status says completed but nothing came.",Delivery
+T0085,I want to update my phone number.,Account
+T0035,"Hello, The website is very slow today.",Technical
+T0061,My order arrived with a missing item.,Delivery
